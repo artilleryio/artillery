@@ -14,10 +14,10 @@
   "author": "",
   "license": "MPL-2.0",
   "dependencies": {
-    "@playwright/browser-chromium": "1.64.1",
-    "@playwright/test": "1.64.1",
+    "@playwright/browser-chromium": "1.65.2",
+    "@playwright/test": "1.65.2",
     "debug": "^4.4.3",
-    "playwright": "1.64.1"
+    "playwright": "1.65.2"
   },
   "devDependencies": {
     "zx": "^8.1.4"
